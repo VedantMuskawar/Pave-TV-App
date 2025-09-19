@@ -1,0 +1,47 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "SCH_ORDERS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "orgID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "deliveryDate",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "dispatchStart",
+          "order": "ASCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "SCH_ORDERS",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "orgID",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "orderDate",
+          "order": "DESCENDING"
+        }
+      ]
+    },
+    {
+      "collectionGroup": "MEMBERSHIP",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "userID",
+          "order": "ASCENDING"
+        }
+      ]
+    }
+  ],
+  "fieldOverrides": []
+}
